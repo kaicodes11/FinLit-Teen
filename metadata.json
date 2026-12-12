@@ -1,0 +1,6 @@
+{
+  "name": "FinLit Teen",
+  "description": "A gamified personal finance and Indian stock-market basics learning platform for teenagers ages 13 to 18.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
